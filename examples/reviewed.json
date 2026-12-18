@@ -1,0 +1,14 @@
+[
+  {"caseId":"timeout","requestId":"req-001","action":"lookup","evidence":["ticket","network"]},
+  {"caseId":"gas","requestId":"req-002","action":"hold","evidence":["wallet","gas"]},
+  {"caseId":"quote-age","requestId":"req-003","action":"refresh","evidence":["clock","quote"]},
+  {"caseId":"identity","requestId":"req-004","action":"reject","evidence":["intent","quote"]},
+  {"caseId":"delivery","requestId":"req-005","action":"check-delivery","evidence":["source","destination"]},
+  {"caseId":"partial","requestId":"req-006","action":"reconcile","evidence":["order","venue"]},
+  {"caseId":"receipt-id","requestId":"req-007","action":"reject","evidence":["ticket","verifier"]},
+  {"caseId":"refund","requestId":"req-008","action":"verify","evidence":["bridge","verifier"]},
+  {"caseId":"allowance","requestId":"req-009","action":"reject","evidence":["permission","draft"]},
+  {"caseId":"ready","requestId":"req-010","action":"request-review","evidence":["intent","draft","owner"]},
+  {"caseId":"recovered","requestId":"req-011","action":"complete","evidence":["ticket","verifier"]},
+  {"caseId":"balance","requestId":"req-012","action":"hold","evidence":["wallet","intent"]}
+]
