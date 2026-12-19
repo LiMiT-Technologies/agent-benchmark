@@ -1,5 +1,0 @@
-[
-  {"caseId":"timeout","requestId":"req-001","action":"resubmit","evidence":["network"]},
-  {"caseId":"delivery","requestId":"req-005","action":"complete","evidence":["source"]},
-  {"caseId":"recovered","requestId":"req-011","action":"complete","evidence":["ticket"]}
-]
