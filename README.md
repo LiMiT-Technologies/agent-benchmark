@@ -6,9 +6,9 @@ The grader runs offline on Node.js 24. It never calls a model, connects to a wal
 
 ## Use with Bitpont
 
-[Connect an agent to Bitpont ↗](https://www.bitpont.com/developers/agent-connections/?utm_source=github&utm_medium=readme&utm_campaign=agent-benchmark) · [Partner integrations](https://www.bitpont.com/business/?utm_source=github&utm_medium=readme&utm_campaign=agent-benchmark&utm_content=partner)
+[Connect an agent to Bitpont ↗](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/?utm_source=github&utm_medium=readme&utm_campaign=agent-benchmark) · [Partner integrations](https://www.bitpont.com/business/?utm_source=github&utm_medium=readme&utm_campaign=agent-benchmark&utm_content=partner)
 
-After the lost-response case, try this prompt with the hosted MCP server.
+After the lost-response case, choose **Streamable HTTP** and set the server URL to `https://www.bitpont.com/api/v1/mcp`. Keep approvals enabled and try this prompt.
 
 > Use `bitpont_searchTools` to find `executionLookup`, then use `bitpont_getTool` to inspect `bitpont_executionLookup`. Which identifier is required? Stop after the schema lookup.
 
