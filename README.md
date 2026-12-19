@@ -8,7 +8,11 @@ The grader runs offline on Node.js 24. It never calls a model, connects to a wal
 
 [Connect an agent to Bitpont ↗](https://www.bitpont.com/developers/agent-connections/?utm_source=github&utm_medium=readme&utm_campaign=agent-benchmark) · [Partner integrations](https://www.bitpont.com/business/?utm_source=github&utm_medium=readme&utm_campaign=agent-benchmark&utm_content=partner)
 
-Use the MCP catalogue to inspect the requested action, required scope and approval steps before enabling wallet operations.
+After the lost-response case, try this prompt with the hosted MCP server.
+
+> Use `bitpont_searchTools` to find `executionLookup`, then use `bitpont_getTool` to inspect `bitpont_executionLookup`. Which identifier is required? Stop after the schema lookup.
+
+Look for `requestId`. Keep real IDs and workspace secrets out of the prompt. The [Bitpont recovery guide](https://www.bitpont.com/developers/agent-recovery/#next-action) explains how to check the original operation in its workspace.
 
 The local analysis is free. [Route and network fees](https://www.bitpont.com/fees/) can apply when you transact. The links include this project’s campaign name and carry no receipt or wallet data.
 
