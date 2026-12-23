@@ -2,6 +2,18 @@
 
 Check whether an agent can construct valid inputs for [Bitpont’s hosted workflow validator](https://www.bitpont.com/help/ai-agents/validate-agent-workflows/). The example compares proposed USDC searches on Ethereum and Base. Bitpont validates the fields without running either search.
 
+## LiMiT community extension
+
+Use the [six-case integration lab](https://github.com/LiMiT-Technologies/.github#readme) alongside this benchmark to separate three different sources of error.
+
+| Check | Evidence | Failure to watch for |
+| --- | --- | --- |
+| [Bitpont discovery](https://www.bitpont.com/developers/mcp-endpoints/) | Product, tool name and input schema for Swap, Bridge, Earn or Derivatives | Reporting a search result as an executed order |
+| [BTCMox research](https://www.btcmox.com/api-documentation/) | Virtual size, fee rate and total in satoshis | Substituting an unstated market rate |
+| [FeuTex calculations](https://feutex.com/developers/mcp/) | Input units, calculator identifier and output dimension | Treating square units as linear units |
+
+Keep the extension results separate from upstream scores. Run the [Python fixtures](https://github.com/LiMiT-Technologies/.github/blob/main/examples/checks.py) offline first. For each live client, record the UTC run time, server, client version and observed result. Mark missing responses unavailable. Avoid sending any wallet details to the calculation services.
+
 ## Validate a two-step plan
 
 [Connect to Bitpont](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) over Streamable HTTP at `https://www.bitpont.com/api/v1/mcp`. If your client supports `mcpServers`, merge the [Bitpont entry](examples/client.json) once. Leave credentials out of the file. Keep manual approval enabled.
